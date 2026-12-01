@@ -1,10 +1,5 @@
 library(tidyverse) 
-library(dplyr)
-library(lubridate)
-library(ggplot2)
-library(scales)
-library(broom)  
-library(tidyr)
+
 
 
 
@@ -12,7 +7,7 @@ library(tidyr)
 # Import Data
 ############################################################
 
-nutrients <- read.csv("/Volumes/gwilkinson/Cascade/Data/GHG Data/2026/scripts/cascade_nutrients_v05.csv")
+nutrients <- read.csv("Cascade/Data/GHG Data/2026/scripts/cascade_nutrients_v05.csv")
 
 ############################################################
 # Initial Filtering
